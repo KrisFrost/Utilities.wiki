@@ -1,4 +1,6 @@
 This page is setup for the Sox2 utility.
+exe download for this file.
+https://github.com/KrisFrost/Utilities/blob/4ef0c847b29741da0a1ea7e070be66c8f975afc5/Sox2.zip
 
 Sox2 is a follow up to Sox which was originally designed to perform a TCP ping back in 2001.  Sox2 is an evolution in that it allows you to run a tcp ping continuous.  
 
