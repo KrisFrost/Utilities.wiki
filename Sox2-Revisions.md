@@ -1,0 +1,1 @@
+8-16-21 - Changed code so now it will use AddressList and look through all IP's returned for a host name instead of just the first one.  If continuous, it will do a DNS look up every time in case DNS changes.  
